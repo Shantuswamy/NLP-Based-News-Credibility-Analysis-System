@@ -1,0 +1,21 @@
+[project]
+name = "false-news-detectionsystem"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.3",
+    "loguru>=0.7.3",
+    "matplotlib>=3.10.8",
+    "newsdataapi>=0.1.30",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pyodbc>=5.3.0",
+    "requests>=2.33.1",
+    "scikit-learn>=1.8.0",
+    "spacy>=3.8.14",
+    "sqlalchemy>=2.0.49",
+    "streamlit>=1.56.0",
+    "uvicorn>=0.44.0",
+]

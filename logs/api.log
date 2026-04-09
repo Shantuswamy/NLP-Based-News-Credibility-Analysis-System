@@ -1,0 +1,815 @@
+2026-04-07 14:52:21.779 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: no comment is expected from barack obama members o | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0823s
+2026-04-07 15:05:17.772 | ERROR    | main:PredictNews:41 - Prediction_failed
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 360
+               │     └ 3
+               └ <function _main at 0x00000288BA3744A0>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 360
+           │    └ <function BaseProcess._bootstrap at 0x00000288BA26A160>
+           └ <SpawnProcess name='SpawnProcess-56' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x00000288BA2696C0>
+    └ <SpawnProcess name='SpawnProcess-56' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x00000288BA3380E0>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-56' parent=9440 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-56' parent=9440 started>
+    │    └ <function subprocess_started at 0x00000288BC731A80>
+    └ <SpawnProcess name='SpawnProcess-56' parent=9440 started>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=792, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x00000288BC73F140>>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\server.py", line 75, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x00000288BC6B9DA0>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x00000288BA3380E0>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x00000288BC73F140>
+           │           │    │             └ [<socket.socket fd=792, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x00000288BC730EA0>
+           │           └ <uvicorn.server.Server object at 0x00000288BC73F140>
+           └ <function run at 0x00000288BBF8FA60>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x00000288BA1D8BA0>
+           │      └ <function Runner.run at 0x00000288BC0111C0>
+           └ <asyncio.runners.Runner object at 0x00000288BC564C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-pa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x00000288BC00ECA0>
+           │    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x00000288BC564C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x00000288BC00EC00>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x00000288BC010A40>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x00000288BBF46160>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000288F5A63D60>()>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000288F5A63D60>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000288F5A63D60>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000288F5A63D60>()>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x00000288BC73E540>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63DA0>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+                 │    └ <fastapi.applications.FastAPI object at 0x00000288BBF16540>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x00000288BC73E540>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63DA0>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63DA0>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000288F59078F0>
+          └ <fastapi.applications.FastAPI object at 0x00000288BBF16540>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x00000288BC753D80>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x00000288F58421E0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000288F59078F0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x00000288BC753D80>
+          │                            │    │    │     │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x00000288F5A78830>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x00000288F57AD070>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x00000288F58421E0>
+          └ <function wrap_app_handling_exceptions at 0x00000288BD73A5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C756C0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x00000288F57AD070>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C756C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x00000288F5813D70>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x00000288F57AD070>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C756C0>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x00000288F5813D70>>
+          └ <fastapi.routing.APIRouter object at 0x00000288F5813D70>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C756C0>
+          │     │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function Route.handle at 0x00000288BD73BB00>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C756C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function request_response.<locals>.app at 0x00000288F5C753A0>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C756C0>
+          │                            │    │        │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x00000288F5A78440>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x00000288F5C75760>
+          └ <function wrap_app_handling_exceptions at 0x00000288BD73A5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x00000288F5C758A0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000288F5A63...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x00000288F5C75760>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x00000288F5A78440>
+                     └ <function get_request_handler.<locals>.app at 0x00000288F5C75300>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x00000288BD765B20>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 328, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'input_obj': NewInput(text='no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter...
+                 │         └ <function PredictNews at 0x00000288F5C75260>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+> File "C:\Users\Shanthkumar\False-News-DetectionSystem\main.py", line 32, in PredictNews
+    predictions=predict(input_text)
+                │       └ 'no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter movements called for the ly...
+                └ <function predict at 0x00000288F58980E0>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\unpickle.py", line 20, in predict
+    top_words=get_gnb_top_words(newtext)
+              │                 └ 'no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter movements called for the ly...
+              └ <function get_gnb_top_words at 0x00000288DA662160>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\preprocessor.py", line 31, in get_gnb_top_words
+    tfidf = pipeline.named_steps['tfidf']
+            └ 'no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter movements called for the ly...
+
+AttributeError: 'str' object has no attribute 'named_steps'
+2026-04-07 15:06:19.263 | ERROR    | main:PredictNews:41 - Prediction_failed
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 364
+               │     └ 3
+               └ <function _main at 0x00000170407544A0>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 364
+           │    └ <function BaseProcess._bootstrap at 0x000001704064A160>
+           └ <SpawnProcess name='SpawnProcess-57' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x00000170406496C0>
+    └ <SpawnProcess name='SpawnProcess-57' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x00000170407180E0>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-57' parent=9440 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-57' parent=9440 started>
+    │    └ <function subprocess_started at 0x0000017042A91A80>
+    └ <SpawnProcess name='SpawnProcess-57' parent=9440 started>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=820, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x0000017042A9F140>>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\server.py", line 75, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x0000017042A19DA0>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x00000170407180E0>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x0000017042A9F140>
+           │           │    │             └ [<socket.socket fd=820, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x0000017042A90EA0>
+           │           └ <uvicorn.server.Server object at 0x0000017042A9F140>
+           └ <function run at 0x00000170422FFA60>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x00000170405B8BA0>
+           │      └ <function Runner.run at 0x00000170423811C0>
+           └ <asyncio.runners.Runner object at 0x00000170428D4C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-pa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000001704237ECA0>
+           │    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x00000170428D4C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x000001704237EC00>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x0000017042380A40>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x00000170422B6160>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001707BDE7F70>()>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001707BDE7F70>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001707BDE7F70>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001707BDE7F70>()>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x000001707BB36780>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7FB0>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+                 │    └ <fastapi.applications.FastAPI object at 0x00000170608AEEA0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x000001707BB36780>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7FB0>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7FB0>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x000001707BBB8A70>
+          └ <fastapi.applications.FastAPI object at 0x00000170608AEEA0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x0000017042AB3D80>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001707BBB8920>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x000001707BBB8A70>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x0000017042AB3D80>
+          │                            │    │    │     │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x000001707BE00A40>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001707BB374A0>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001707BBB8920>
+          └ <function wrap_app_handling_exceptions at 0x0000017043A9A5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E96C0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001707BB374A0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E96C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x000001707A822F90>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001707BB374A0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E96C0>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x000001707A822F90>>
+          └ <fastapi.routing.APIRouter object at 0x000001707A822F90>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E96C0>
+          │     │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function Route.handle at 0x0000017043A9BB00>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E96C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function request_response.<locals>.app at 0x000001707C0E93A0>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E96C0>
+          │                            │    │        │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x000001707BE004D0>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x000001707C0E9760>
+          └ <function wrap_app_handling_exceptions at 0x0000017043A9A5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001707C0E98A0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001707BDE7...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x000001707C0E9760>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x000001707BE004D0>
+                     └ <function get_request_handler.<locals>.app at 0x000001707C0E9300>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x0000017043AC5B20>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 328, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'input_obj': NewInput(text='no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter...
+                 │         └ <function PredictNews at 0x000001707C0E9260>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+> File "C:\Users\Shanthkumar\False-News-DetectionSystem\main.py", line 32, in PredictNews
+    predictions=predict(input_text)
+                │       └ 'no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter movements called for the ly...
+                └ <function predict at 0x000001707BC040E0>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\unpickle.py", line 20, in predict
+    top_words=get_gnb_top_words(model)
+              │                 └ Pipeline(steps=[('TfIdf',
+              │                                    TfidfVectorizer(max_features=10000, ngram_range=(1, 2),
+              │                                             ...
+              └ <function get_gnb_top_words at 0x00000170609D2160>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\preprocessor.py", line 31, in get_gnb_top_words
+    tfidf = pipeline.named_steps['tfidf']
+            │        └ <property object at 0x000001707BB31AD0>
+            └ Pipeline(steps=[('TfIdf',
+                               TfidfVectorizer(max_features=10000, ngram_range=(1, 2),
+                                        ...
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\sklearn\utils\_bunch.py", line 42, in __getitem__
+    return super().__getitem__(key)
+                               └ 'tfidf'
+
+KeyError: 'tfidf'
+2026-04-07 15:07:38.396 | ERROR    | main:PredictNews:41 - Prediction_failed
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 188
+               │     └ 3
+               └ <function _main at 0x000001C66B9344A0>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 188
+           │    └ <function BaseProcess._bootstrap at 0x000001C66B82A160>
+           └ <SpawnProcess name='SpawnProcess-58' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x000001C66B8296C0>
+    └ <SpawnProcess name='SpawnProcess-58' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x000001C66B8F80E0>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-58' parent=9440 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-58' parent=9440 started>
+    │    └ <function subprocess_started at 0x000001C66DD11A80>
+    └ <SpawnProcess name='SpawnProcess-58' parent=9440 started>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=780, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x000001C66DD1F140>>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\server.py", line 75, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x000001C66DC99DA0>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x000001C66B8F80E0>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x000001C66DD1F140>
+           │           │    │             └ [<socket.socket fd=780, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x000001C66DD10EA0>
+           │           └ <uvicorn.server.Server object at 0x000001C66DD1F140>
+           └ <function run at 0x000001C66D53FA60>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x000001C66B798BA0>
+           │      └ <function Runner.run at 0x000001C66D5C11C0>
+           └ <asyncio.runners.Runner object at 0x000001C66DB14C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-pa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000001C66D5BECA0>
+           │    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x000001C66DB14C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x000001C66D5BEC00>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001C66D5C0A40>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001C66D4F6160>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001C62542DF30>()>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001C62542DF30>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001C62542DF30>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x000001C62542DF30>()>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x000001C66DD1E540>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033D70>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+                 │    └ <fastapi.applications.FastAPI object at 0x000001C626BFEEA0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x000001C66DD1E540>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033D70>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033D70>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x000001C6270A20C0>
+          └ <fastapi.applications.FastAPI object at 0x000001C626BFEEA0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x000001C66DD33D80>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001C626DB8EC0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x000001C6270A20C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x000001C66DD33D80>
+          │                            │    │    │     │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x000001C627048B60>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001C626D90C50>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001C626DB8EC0>
+          └ <function wrap_app_handling_exceptions at 0x000001C66ED1A5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272456C0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001C626D90C50>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272456C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x000001C6270A3CB0>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001C626D90C50>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272456C0>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x000001C6270A3CB0>>
+          └ <fastapi.routing.APIRouter object at 0x000001C6270A3CB0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272456C0>
+          │     │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function Route.handle at 0x000001C66ED1BB00>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272456C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function request_response.<locals>.app at 0x000001C6272453A0>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272456C0>
+          │                            │    │        │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x000001C627048320>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x000001C627245760>
+          └ <function wrap_app_handling_exceptions at 0x000001C66ED1A5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001C6272458A0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x000001C627033...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x000001C627245760>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x000001C627048320>
+                     └ <function get_request_handler.<locals>.app at 0x000001C627245300>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x000001C66ED45B20>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 328, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'input_obj': NewInput(text='no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter...
+                 │         └ <function PredictNews at 0x000001C627245260>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+> File "C:\Users\Shanthkumar\False-News-DetectionSystem\main.py", line 32, in PredictNews
+    predictions=predict(input_text)
+                │       └ 'no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter movements called for the ly...
+                └ <function predict at 0x000001C626E680E0>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\unpickle.py", line 20, in predict
+    top_words=get_gnb_top_words(model)
+              │                 └ Pipeline(steps=[('TfIdf',
+              │                                    TfidfVectorizer(max_features=10000, ngram_range=(1, 2),
+              │                                             ...
+              └ <function get_gnb_top_words at 0x000001C60BC56200>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\preprocessor.py", line 31, in get_gnb_top_words
+    tfidf = pipeline.named_steps['TFIDF']
+            │        └ <property object at 0x000001C626E4C8B0>
+            └ Pipeline(steps=[('TfIdf',
+                               TfidfVectorizer(max_features=10000, ngram_range=(1, 2),
+                                        ...
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\sklearn\utils\_bunch.py", line 42, in __getitem__
+    return super().__getitem__(key)
+                               └ 'TFIDF'
+
+KeyError: 'TFIDF'
+2026-04-07 15:08:07.861 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: no comment is expected from barack obama members o | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {' ': 0.4955419689107889, 'e': 0.37217631181313643, 'a': 0.2717868798705075, 'r': 0.2418400685744456, 'i': 0.23870308283261737, 't': 0.23163363161132036, 'n': 0.22289581398835856, 'o': 0.19517921725033124, 's': 0.17963539259694317, 'l': 0.15498170118718743, 'c': 0.1348964582685796, 'd': 0.10155629096811361, 'm': 0.09936804400174253, 'p': 0.0989305778974647, 'u': 0.09884907136548521, 'e  ': 0.09645018868542547, 'y': 0.06950838221387666, 'g': 0.062350347198089316, '  s': 0.06181183505733956, 'h': 0.059934737128388114}} | Latency: 0.0560s
+2026-04-07 15:11:12.475 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: no comment is expected from barack obama members o | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {' ': 0.5, 'e': 0.37, 'a': 0.27, 'r': 0.24, 'i': 0.24}} | Latency: 0.0981s
+2026-04-07 15:13:31.072 | ERROR    | main:PredictNews:41 - Prediction_failed
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 352
+               │     └ 3
+               └ <function _main at 0x000002945D1344A0>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 352
+           │    └ <function BaseProcess._bootstrap at 0x000002945D02A160>
+           └ <SpawnProcess name='SpawnProcess-64' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x000002945D0296C0>
+    └ <SpawnProcess name='SpawnProcess-64' parent=9440 started>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x000002945D0F80E0>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-64' parent=9440 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-64' parent=9440 started>
+    │    └ <function subprocess_started at 0x000002945F4D1A80>
+    └ <SpawnProcess name='SpawnProcess-64' parent=9440 started>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=792, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x000002945F4DF140>>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\server.py", line 75, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x000002945F459DA0>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x000002945D0F80E0>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x000002945F4DF140>
+           │           │    │             └ [<socket.socket fd=792, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x000002945F4D0EA0>
+           │           └ <uvicorn.server.Server object at 0x000002945F4DF140>
+           └ <function run at 0x000002945ED3FA60>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x000002945CF98BA0>
+           │      └ <function Runner.run at 0x000002945EDC11C0>
+           └ <asyncio.runners.Runner object at 0x000002945F314C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-pa...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000002945EDBECA0>
+           │    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x000002945F314C50>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x000002945EDBEC00>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000002945EDC0A40>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000002945ECF6160>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000294187FBD30>()>
+  File "C:\Users\Shanthkumar\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000294187FBD30>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000294187FBD30>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <_asyncio.TaskStepMethWrapper object at 0x00000294187FBD30>()>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x0000029418416780>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FBD70>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+                 │    └ <fastapi.applications.FastAPI object at 0x000002945F576E40>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x0000029418416780>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FBD70>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FBD70>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000294184460C0>
+          └ <fastapi.applications.FastAPI object at 0x000002945F576E40>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x000002945F4F3D80>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000002947FE9A1E0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x00000294184460C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x000002945F4F3D80>
+          │                            │    │    │     │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x0000029418818A10>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000002941863B4A0>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000002947FE9A1E0>
+          └ <function wrap_app_handling_exceptions at 0x00000294604BA5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF56C0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000002941863B4A0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF56C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x0000029418819D30>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000002941863B4A0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF56C0>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x0000029418819D30>>
+          └ <fastapi.routing.APIRouter object at 0x0000029418819D30>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF56C0>
+          │     │      │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function Route.handle at 0x00000294604BBB00>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF56C0>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function request_response.<locals>.app at 0x0000029418AF53A0>
+          └ APIRoute(path='/Predict', name='PredictNews', methods=['POST'])
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF56C0>
+          │                            │    │        │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x0000029418818950>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x0000029418AF5760>
+          └ <function wrap_app_handling_exceptions at 0x00000294604BA5C0>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x0000029418AF58A0>
+          │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x00000294187FB...
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x0000029418AF5760>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 120, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x0000029418818950>
+                     └ <function get_request_handler.<locals>.app at 0x0000029418AF5300>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x00000294604E5B20>
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\fastapi\routing.py", line 328, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'input_obj': NewInput(text='no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter...
+                 │         └ <function PredictNews at 0x0000029418AF5260>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+> File "C:\Users\Shanthkumar\False-News-DetectionSystem\main.py", line 32, in PredictNews
+    predictions=predict(input_text)
+                │       └ 'no comment is expected from barack obama members of the fyf911 or fukyoflag and blacklivesmatter movements called for the ly...
+                └ <function predict at 0x00000294186140E0>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\unpickle.py", line 20, in predict
+    top_words=get_gnb_top_words(model,top_n=5)
+              │                 └ Pipeline(steps=[('TfIdf',
+              │                                    TfidfVectorizer(max_features=10000, ngram_range=(1, 2),
+              │                                             ...
+              └ <function get_gnb_top_words at 0x000002947D3E6200>
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\model\preprocessor.py", line 30, in get_gnb_top_words
+    tfidf = pipeline.named_steps['tfidf']
+            │        └ <property object at 0x0000029418600A40>
+            └ Pipeline(steps=[('TfIdf',
+                               TfidfVectorizer(max_features=10000, ngram_range=(1, 2),
+                                        ...
+
+  File "C:\Users\Shanthkumar\False-News-DetectionSystem\.venv\Lib\site-packages\sklearn\utils\_bunch.py", line 42, in __getitem__
+    return super().__getitem__(key)
+                               └ 'tfidf'
+
+KeyError: 'tfidf'
+2026-04-07 15:13:58.710 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: no comment is expected from barack obama members o | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {'r e': 0.0542638341383339, 'e r': 0.052276421518587725, 'o n': 0.05083671222235664, 't e': 0.04645115100692248, 'i n': 0.044704755169970974}} | Latency: 0.0309s
+2026-04-07 15:18:17.123 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: no comment is expected from barack obama members o | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {}} | Latency: 0.0478s
+2026-04-07 15:18:45.861 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: time someone sued the southern poverty law centero | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {}} | Latency: 0.0969s
+2026-04-07 15:19:37.248 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: time someone sued the southern poverty law centero | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {}} | Latency: 0.0763s
+2026-04-07 15:19:42.033 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: time someone sued the southern poverty law centero | Result: {'prediction': 'It is True News', 'confidence': '100.00%', 'Top Words': {'e': 0.37217631181313643, 'a': 0.2717868798705075, 'r': 0.2418400685744456, 'i': 0.23870308283261737, 't': 0.23163363161132036}} | Latency: 0.0440s
+2026-04-07 22:20:28.130 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1371s
+2026-04-07 23:36:42.518 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1251s
+2026-04-07 23:37:17.625 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0522s
+2026-04-07 23:47:09.260 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1276s
+2026-04-07 23:49:10.934 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1283s
+2026-04-07 23:49:16.567 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1174s
+2026-04-07 23:50:04.864 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1156s
+2026-04-07 23:50:12.400 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1220s
+2026-04-07 23:51:57.838 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1007s
+2026-04-07 23:52:03.848 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0519s
+2026-04-07 23:52:33.465 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0915s
+2026-04-07 23:52:37.546 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1267s
+2026-04-07 23:54:53.865 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0759s
+2026-04-07 23:55:27.955 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1014s
+2026-04-07 23:55:54.555 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0622s
+2026-04-07 23:58:24.123 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0419s
+2026-04-07 23:59:59.573 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1289s
+2026-04-08 00:00:52.212 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0693s
+2026-04-08 00:02:58.833 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1111s
+2026-04-08 00:04:07.231 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0340s
+2026-04-08 00:07:37.477 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1373s
+2026-04-08 00:09:20.421 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1241s
+2026-04-08 00:15:28.466 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1321s
+2026-04-08 00:15:34.995 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0637s
+2026-04-08 00:21:23.576 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1443s
+2026-04-08 00:21:26.558 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1032s
+2026-04-08 00:21:51.258 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.1224s
+2026-04-08 00:22:23.164 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0782s
+2026-04-08 00:23:07.290 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: all we can say on this one is it s about time some | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0840s
+2026-04-08 18:34:15.635 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump yesterday this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.2704s
+2026-04-08 19:45:29.678 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0316s
+2026-04-08 19:46:31.523 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0372s
+2026-04-08 19:46:52.406 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0409s
+2026-04-08 19:49:16.698 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0428s
+2026-04-08 19:50:39.611 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0297s
+2026-04-08 19:51:04.662 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0839s
+2026-04-08 19:51:48.272 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0319s
+2026-04-08 19:52:55.802 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0219s
+2026-04-08 19:57:12.241 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0206s
+2026-04-08 19:58:03.204 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0240s
+2026-04-08 19:58:21.057 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0152s
+2026-04-08 19:59:11.622 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: donald trump died this morning | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0000s
+2026-04-08 20:11:26.506 | INFO     | main:PredictNews:34 - PREDICTION_SUCCESS | Text_Snippet: i have etaen breakfast and had my luch she betraye | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0396s
+2026-04-09 15:10:34.504 | INFO     | main:PredictNews:42 - PREDICTION_SUCCESS | Text_Snippet: Country Name · ISO3. Code ; Afghanistan. AFG. 004  | Result: {'prediction': 'It is True News', 'confidence': '100.00%'} | Latency: 0.0641s
